@@ -1,0 +1,18 @@
+config,buoy_name,lat_ddm,lon_ddm
+Race Lap,Start/Finish,45° 51.000' N,6° 09.600' E
+Race Lap,Mark 2,45° 51.300' N,6° 10.200' E
+Race Lap,Mark 3,45° 51.120' N,6° 10.800' E
+Race Lap,Mark 4,45° 50.760' N,6° 10.500' E
+Race Lap,Mark 5,45° 50.640' N,6° 09.900' E
+Start Lap,Start/Finish,45° 51.000' N,6° 09.600' E
+Start Lap,Mark 3,45° 51.120' N,6° 10.800' E
+Start Lap,Mark 5,45° 50.640' N,6° 09.900' E
+Long Lap,Start/Finish,45° 51.000' N,6° 09.600' E
+Long Lap,Mark A,45° 51.480' N,6° 09.900' E
+Long Lap,Mark 2,45° 51.300' N,6° 10.200' E
+Long Lap,Mark 3,45° 51.120' N,6° 10.800' E
+Long Lap,Mark 4,45° 50.760' N,6° 10.500' E
+Long Lap,Mark 5,45° 50.640' N,6° 09.900' E
+Short Lap,Start/Finish,45° 51.000' N,6° 09.600' E
+Short Lap,Mark 3,45° 51.120' N,6° 10.800' E
+Short Lap,Mark 4,45° 50.760' N,6° 10.500' E

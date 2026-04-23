@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python main.py)",
+      "Bash(python -c \"from e1tools.core.racing_line import compute_racing_line; from e1tools.core.data_loader import get_sample_data; d=get_sample_data\\(\\); rl=compute_racing_line\\(d['Start']\\); print\\('OK, points:', len\\(rl\\), 'first:', rl[0]\\)\")",
+      "Bash(python -c ' *)",
+      "Bash(python -)",
+      "Bash(python -m e1tools.main)",
+      "Bash(python -c \"from e1tools.core.racing_line import compute_racing_line; print\\('import ok'\\)\")"
+    ]
+  }
+}
