@@ -21,3 +21,10 @@ dist/
 # OS
 .DS_Store
 Thumbs.db
+
+# Excel temp/lock files
+~$*.xlsx
+~$*.xls
+
+# Claude Code local settings
+.claude/settings.local.json
